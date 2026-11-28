@@ -1,0 +1,116 @@
+{
+  "format": 1,
+  "split": "test",
+  "sample_count": 2473,
+  "frame_count": 6073,
+  "test_target_records": 806,
+  "grid_shape": [
+    340,
+    200
+  ],
+  "nonoverlap_rows": [
+    0,
+    450,
+    900,
+    1350,
+    1800,
+    2250
+  ],
+  "encoded_columns": [
+    "MAG",
+    "DEPTH_LOCAL_MEAN",
+    "DEPTH_LOCAL_STD",
+    "MAX_SPREAD_100KM_DEG",
+    "STD_LOCAL",
+    "REGIME_ENTROPY",
+    "REGIME_GINI"
+  ],
+  "validity_columns": [
+    "MAX_SPREAD_100KM_DEG",
+    "STD_LOCAL",
+    "CONSISTENCY_R_MEAN"
+  ],
+  "models": {
+    "M1": {
+      "weights": "weights/M1.pt",
+      "channels": [
+        0
+      ],
+      "kind": "features"
+    },
+    "M2": {
+      "weights": "weights/M2.pt",
+      "channels": [
+        0,
+        1,
+        2
+      ],
+      "kind": "features"
+    },
+    "M3": {
+      "weights": "weights/M3.pt",
+      "channels": [
+        0,
+        3,
+        4
+      ],
+      "kind": "features"
+    },
+    "M4": {
+      "weights": "weights/M4.pt",
+      "channels": [
+        0,
+        5,
+        6
+      ],
+      "kind": "features"
+    },
+    "M5": {
+      "weights": "weights/M5.pt",
+      "channels": [
+        0,
+        1,
+        2
+      ],
+      "kind": "zero"
+    },
+    "M6": {
+      "weights": "weights/M6.pt",
+      "channels": [
+        0,
+        4,
+        8
+      ],
+      "kind": "constant_on_support",
+      "mask_columns": [
+        1,
+        2
+      ]
+    },
+    "M7": {
+      "weights": "weights/M7.pt",
+      "channels": [
+        0,
+        3,
+        8
+      ],
+      "kind": "constant_on_support",
+      "mask_columns": [
+        0,
+        2
+      ]
+    }
+  },
+  "files_sha256": {
+    "test_data/region_meta.json": "ca55daeb589235ff20d250c74e612005787d5bdc896a63b54cf2514b0f8f9b63",
+    "test_data/sample_index.csv": "a6f16529a4d0ec43fc68f4025e670aaa963e4c96607df80a029c84a5c90113c4",
+    "test_data/test_arrays.npz": "7055e765060c2083e1f81309153faddf926aba964c7fb1c1c5075c84dd81a7a4",
+    "weights/M1.pt": "5c74913e8127428b18f848dd274255758901a6db978077ad11da215310215fa0",
+    "weights/M2.pt": "d533e5116ec0f66c7f1d0455d8ac2392686a3513e552848d511d3f2427825fca",
+    "weights/M3.pt": "e53f06e6f399611625f666f69d683180d04c94f52803b180d79d3eb10f3915d8",
+    "weights/M4.pt": "733e712904a6e9792e9c7d3db0d63d7d66c7df6b19c599b0b4746d526003a362",
+    "weights/M5.pt": "78264f4d89703f0c36adba16ea5e4696428c78ceffeacc7f5ebeb66be3a3ae0b",
+    "weights/M6.pt": "0b90ac56b131a52a8665f3c9683eb4071373f602bbd0eb6380c4c081f3f05b89",
+    "weights/M7.pt": "49f2d3d1da6a194f765737702c15c07bccf04f6ce6116849ce64b1a761a66af2"
+  }
+}

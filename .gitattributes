@@ -1,2 +1,7 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Preserve the original bytes of CSV files checked against the manifests.
+/convlstm/results/test_data/sample_index.csv -text
+/rf/results/data/japan_1978_2008.csv -text
+/rf/results/data/japan_1978_2024.csv -text

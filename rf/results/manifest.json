@@ -1,0 +1,11 @@
+{
+  "scope": "Japan only",
+  "rows": {
+    "1978_2008": 3872,
+    "1978_2024": 7359
+  },
+  "data_sha256": {
+    "japan_1978_2008.csv": "aa031637dce86fe15453d1507973cee695a19d6b4bc09b1493b36e0ac6777e71",
+    "japan_1978_2024.csv": "7a35ff113d994bf96ed9c93b4ece3ee7a915c1ec050334dc648d83d906f687c4"
+  }
+}
